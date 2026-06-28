@@ -36,7 +36,7 @@ Founded in **1889** by **Reverend Thaddeus "Big Daddy" Lovejoy**, a former pimp 
 ### **🥃 The Bootlegger’s Ballad (1923)**
 Prohibition hit Cambridge like a **freight train**. 
 - but there was one man with a plan. His **"Devil’s Tears"** whiskey was so strong it could **strip paint, dissolve regrets, summon demons, and so on**. 
-- But when **Reverend Lovejoy** betrayed him in a **devil’s bargain**, the lines between **crime and religion** blurred forever. The result? A city where **"getting "bitches n’ hoes"** is a *community service.
+- But when **Reverend Lovejoy** betrayed him in a **devil’s bargain**, the lines between **crime and religion** blurred forever. The result? A city where **"getting bitches n’ hoes"** is a *community service.
 ---
 
 ## **🧭 How to Navigate This Wiki (Without Losing Your Sanity)**
